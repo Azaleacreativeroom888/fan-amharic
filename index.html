@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ማንጋ በአማርኛ｜アムハラ語まんが</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@400;800&family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3ead6;--ink:#2b1a12;--coffee:#3b2016;--green:#1f6b45;--gold:#e5a916;--red:#a92b23;--card:#fbf6ea;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1e140f;--ink:#f3e7cf;--card:#2c1e16;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Shippori Mincho","Noto Serif Ethiopic",serif;line-height:1.9}
+.eth{font-family:"Noto Serif Ethiopic",serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+/* ティベブ（民族衣装の織り縁）風の帯 */
+.tibeb{height:30px;background:
+ repeating-linear-gradient(90deg,transparent 0 10px,var(--coffee) 10px 12px,transparent 12px 24px) 0 0/100% 6px no-repeat,
+ conic-gradient(from 45deg,var(--gold) 25%,var(--red) 0 50%,var(--gold) 0 75%,var(--green) 0) 0 6px/20px 20px repeat-x,
+ var(--coffee)}
+header{background:var(--coffee);color:#f8edd4}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding:14px 16px}
+nav a{text-decoration:none;text-align:center;line-height:1.4;border-bottom:2px solid transparent;font-size:.8rem}
+nav a span{display:block;font-size:1rem}
+nav a:hover,nav a[aria-current]{border-color:var(--gold)}
+.wrap{max-width:920px;margin:auto;padding:0 20px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:40px;padding:56px 0}
+.hero-text{flex:1 1 340px}
+h1{font-size:clamp(2.4rem,8vw,4.2rem);font-weight:800;line-height:1.35}
+.sub{font-size:1.2rem;font-weight:700;color:var(--green);filter:brightness(1.2);margin:8px 0 16px}
+.btn{display:inline-block;margin-top:24px;padding:10px 28px;background:var(--red);color:#fff;text-decoration:none;border-radius:40px 40px 4px 4px}
+/* 教会の窓を思わせるアーチ型の表紙 */
+.arch{width:260px;height:350px;border-radius:130px 130px 6px 6px;border:8px solid var(--gold);outline:4px solid var(--green);outline-offset:4px;background:radial-gradient(circle at 50% 35%,var(--gold) 0 46px,transparent 47px),linear-gradient(160deg,var(--red),var(--coffee));display:flex;align-items:flex-end;justify-content:center;color:#f8edd4;font-size:5rem;font-weight:800;padding-bottom:28px}
+h2{text-align:center;font-size:1.6rem;margin:24px 0 28px}
+h2 small{display:block;font-size:.85rem;font-weight:400}
+.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.work{background:var(--card);border-top:8px solid var(--green);padding:20px;box-shadow:6px 6px 0 var(--coffee)}
+.work:nth-child(2){border-color:var(--gold)}
+.work:nth-child(3){border-color:var(--red)}
+.work h3{font-size:1.15rem}
+.about{text-align:center;max-width:620px;margin:56px auto}
+footer{background:var(--coffee);color:#f8edd4;text-align:center;padding:24px;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="メインメニュー">
+    <a href="index.html" aria-current="page"><span class="eth" lang="am">መነሻ</span>ホーム</a>
+    <a href="translation.html"><span class="eth" lang="am">ትርጉም</span>翻訳ログ</a>
+    <a href="blog.html"><span class="eth" lang="am">ብሎግ</span>ブログ</a>
+    <a href="gallery.html"><span class="eth" lang="am">ሥዕሎች</span>ギャラリー</a>
+    <a href="contact.html"><span class="eth" lang="am">ያግኙን</span>お問い合わせ</a>
+  </nav>
+</header>
+<div class="tibeb" aria-hidden="true"></div>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-text">
+      <h1 class="eth" lang="am">ማንጋ<br>በአማርኛ</h1>
+      <p class="sub">アムハラ語で読むまんが</p>
+      <p><span class="eth" lang="am">እንኳን ደህና መጡ!</span>（ようこそ！）<br>コーヒーの香りがするような、ゆったりした時間に。日本で描いた物語を、アムハラ語で届けます。</p>
+      <a class="btn" href="gallery.html">作品を見る</a>
+    </div>
+    <div class="arch eth" lang="am" aria-hidden="true">ታሪክ</div>
+  </section>
+
+  <h2><span class="eth" lang="am">አዳዲስ ታሪኮች</span><small>新着作品</small></h2>
+  <div class="works">
+    <article class="work"><h3>作品タイトル 1</h3><p>あらすじをここに書きます。</p></article>
+    <article class="work"><h3>作品タイトル 2</h3><p>あらすじをここに書きます。</p></article>
+    <article class="work"><h3>作品タイトル 3</h3><p>あらすじをここに書きます。</p></article>
+  </div>
+
+  <section class="about">
+    <h2><span class="eth" lang="am">ስለ እኛ</span><small>このサイトについて</small></h2>
+    <p>アムハラ語を学びながら、まんがを翻訳・発信していくサイトです。翻訳の記録は<a href="translation.html">翻訳ログ</a>にまとめます。</p>
+  </section>
+</main>
+
+<div class="tibeb" aria-hidden="true"></div>
+<footer>
+  <p class="eth" lang="am">አመሰግናለሁ</p>
+  <p>&copy; 2026 Azalea Creative Room</p>
+</footer>
+</body>
+</html>
