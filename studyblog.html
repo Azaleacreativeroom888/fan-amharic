@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>勉強のひとことブログ｜ማንጋ በአማርኛ</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@400;800&family=Shippori+Mincho:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3ead6;--ink:#2b1a12;--coffee:#3b2016;--green:#1f6b45;--gold:#e5a916;--red:#a92b23;--card:#fbf6ea;--accent:#a92b23;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#1e140f;--ink:#f3e7cf;--card:#2c1e16;--accent:#f0b93a;color-scheme:dark}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:"Shippori Mincho","Noto Serif Ethiopic",serif;line-height:1.9}
+[lang=am]{font-family:"Noto Serif Ethiopic",serif}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.tibeb{height:30px;background:
+ repeating-linear-gradient(90deg,transparent 0 10px,var(--coffee) 10px 12px,transparent 12px 24px) 0 0/100% 6px no-repeat,
+ conic-gradient(from 45deg,var(--gold) 25%,var(--red) 0 50%,var(--gold) 0 75%,var(--green) 0) 0 6px/20px 20px repeat-x,
+ var(--coffee)}
+header,footer{background:var(--coffee);color:#f8edd4}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;padding:14px 16px}
+nav a{text-decoration:none;text-align:center;line-height:1.4;border-bottom:2px solid transparent;font-size:.8rem}
+nav a span{display:block;font-size:1rem}
+nav a:hover,nav a[aria-current]{border-color:var(--gold)}
+.title{text-align:center;padding:36px 16px 8px}
+.title h1{font-size:2rem}
+main{max-width:720px;margin:24px auto 56px;padding:0 20px}
+.back{display:inline-block;margin-bottom:20px;color:var(--accent);font-weight:700}
+.entry{background:var(--card);box-shadow:6px 6px 0 var(--coffee);margin-bottom:28px}
+.entry h2{font-size:1rem;letter-spacing:.1em;padding:8px 18px;background:var(--gold);color:#2b1a12;border-bottom:4px solid var(--green)}
+.entry p{padding:16px 18px}
+footer{text-align:center;padding:24px;font-size:.85rem}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="メインメニュー">
+    <a href="index.html"><span lang="am">መነሻ</span>ホーム</a>
+    <a href="translation.html" aria-current="true"><span lang="am">ትርጉም</span>翻訳ログ</a>
+    <a href="blog.html"><span lang="am">ብሎግ</span>ブログ</a>
+    <a href="gallery.html"><span lang="am">ሥዕሎች</span>ギャラリー</a>
+    <a href="contact.html"><span lang="am">ያግኙን</span>お問い合わせ</a>
+  </nav>
+</header>
+<div class="tibeb" aria-hidden="true"></div>
+
+<div class="title">
+  <h1>勉強のひとことブログ</h1>
+  <p>アムハラ語の日々の勉強メモ</p>
+</div>
+
+<main>
+  <a class="back" href="translation.html">← 翻訳ログに戻る</a>
+
+  <!-- 新しい日記は <article class="entry"> ごとコピーして、この上に足す -->
+  <article class="entry">
+    <h2>2026 · 12 · 24</h2>
+    <p>日記の内容をここに書く。</p>
+  </article>
+</main>
+
+<div class="tibeb" aria-hidden="true"></div>
+<footer>
+  <p lang="am">አመሰግናለሁ</p>
+  <p>&copy; 2026 Azalea Creative Room</p>
+</footer>
+</body>
+</html>
